@@ -29,6 +29,10 @@ The storage resilience section is also available as a video. — AWS Certificati
 
 <YouTube id="OMf3WIs6FUQ" title="Storage Resilience — durability vs availability, S3 classes, block/file/object | AWS Certification Essentials (SAA-C03) #13" />
 
+The resilience problem-solving session is also available as a video. — AWS Certification Essentials #14
+
+<YouTube id="LCnjUym0rJ0" title="Resilience in 10 questions — Domain 2 scenario practice | AWS Certification Essentials (SAA-C03) #14" />
+
 > Study checklist. Detailed notes to follow.
 
 - Decoupling: SQS, SNS, EventBridge, Step Functions, API Gateway, event-driven/fan-out
