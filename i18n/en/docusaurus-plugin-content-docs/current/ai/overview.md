@@ -42,6 +42,7 @@ AI (especially LLMs) organized from the concepts. No math; the focus is on under
 - [System prompt & role separation](/en/ai/deep-dive/roles-and-system-prompt) — role token stream · prompt injection · LLM07
 - [Pre-training & alignment](/en/ai/deep-dive/pretraining-and-alignment) — SFT · RLHF · shallow alignment · external guardrails
 - [RLHF & refusal mechanism](/en/ai/deep-dive/refusal-and-jailbreak) — three refusal layers · jailbreak categories · guardrails outside the model
+- [Training data provenance & poisoning](/en/ai/deep-dive/data-provenance-and-poisoning) — five data sources · attack surface · three poisoning categories · supply-chain defense · LLM04
 - [RAG internals](/en/ai/deep-dive/rag-internals) — chunking · embeddings · ANN · reranking
 - [Fine-tuning & LoRA](/en/ai/deep-dive/finetuning-lora) — PEFT · LoRA · QLoRA
 - [Inference optimization](/en/ai/deep-dive/inference-optimization) — KV cache · quantization · batching

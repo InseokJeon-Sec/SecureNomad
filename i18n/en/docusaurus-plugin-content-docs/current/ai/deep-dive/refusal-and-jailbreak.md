@@ -113,5 +113,5 @@ Don't make refusal your **only line of defense.** Trusting that the model will r
 > **One-liner** — Not stronger refusal, but a structure outside the model.
 
 :::tip Read on
-The next episode goes one step further back — to **what the model learns from**: the sources of training data and **data poisoning**, where malicious data is mixed in, from a defensive angle. For the big picture, read it alongside the [AI Threat Map (OWASP LLM Top 10)](../advanced/14-ai-threat-map.md).
+The next episode goes one step further back — to **what the model learns from**: [training data provenance and poisoning](./data-provenance-and-poisoning.md), from a defensive angle. For the big picture, read it alongside the [AI Threat Map (OWASP LLM Top 10)](../advanced/14-ai-threat-map.md).
 :::
