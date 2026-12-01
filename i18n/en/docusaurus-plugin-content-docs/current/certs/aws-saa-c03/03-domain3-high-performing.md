@@ -5,7 +5,11 @@ sidebar_position: 4
 description: SAA-C03 High-Performing Architectures study items
 ---
 
+import YouTube from '@site/src/components/YouTube';
+
 # Domain 3 — High-Performing Architectures (24%)
+
+<YouTube id="z8OSp6W-vm4" title="High-Performing Storage — IOPS/throughput/latency, EBS, EFS, FSx & S3 performance | AWS Certification Essentials (SAA-C03) #15" />
 
 > Study checklist. Detailed notes to follow.
 

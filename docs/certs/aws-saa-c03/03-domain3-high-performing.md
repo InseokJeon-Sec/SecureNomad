@@ -5,6 +5,8 @@ sidebar_position: 4
 description: SAA-C03 Domain 3 — 스토리지·컴퓨팅·데이터베이스·네트워킹·데이터 처리의 성능 선택을 시험에 바로 쓰도록 설명한다
 ---
 
+import YouTube from '@site/src/components/YouTube';
+
 # Domain 3 — 고성능 아키텍처 설계 (24%)
 
 :::tip 모르는 서비스·용어가 나오면
@@ -20,6 +22,8 @@ description: SAA-C03 Domain 3 — 스토리지·컴퓨팅·데이터베이스·�
 ---
 
 ## 3.1 고성능·확장형 스토리지
+
+<YouTube id="z8OSp6W-vm4" title="고성능 스토리지 — IOPS·처리량·지연, EBS·EFS·FSx·S3 성능과 선택 | AWS 자격증 바로 알기 #15 (SAA-C03)" />
 
 ### 블록 vs 파일 vs 객체 — 먼저 성격 구분
 - **블록(EBS, Instance Store)**: 한 인스턴스에 붙는 디스크. OS·DB용.
