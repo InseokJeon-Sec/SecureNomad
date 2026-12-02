@@ -43,6 +43,7 @@ AI(특히 LLM, 대규모 언어 모델)를 개념부터 정리한다. 수식 없
 - [사전학습과 사후학습(정렬)](./deep-dive/pretraining-and-alignment.md) — SFT·RLHF·표층 정렬·외부 가드레일
 - [RLHF와 거부 메커니즘](./deep-dive/refusal-and-jailbreak.md) — 거부 3겹·탈옥 범주·모델 밖 가드레일
 - [학습 데이터의 출처와 포이즈닝](./deep-dive/data-provenance-and-poisoning.md) — 데이터 5출처·공격 표면·포이즈닝 3범주·공급망 방어·LLM04
+- [임베딩과 벡터DB — 새 공격 표면](./deep-dive/embeddings-and-vector-db.md) — 의미 지도·의미 검색·역추론·오염 문서·접근통제·LLM08
 - [RAG 내부 동작](./deep-dive/rag-internals.md) — 청킹·임베딩·ANN·리랭킹
 - [파인튜닝과 LoRA](./deep-dive/finetuning-lora.md) — PEFT·LoRA·QLoRA
 - [추론 최적화](./deep-dive/inference-optimization.md) — KV 캐시·양자화·배칭

@@ -125,5 +125,5 @@ Poisoning targets the **training stage**, so a deployed model looks fine no matt
 > **One line** — Before you trust a model, you must be able to trust what it learned from.
 
 :::tip Up next
-The next episode moves into RAG. We look at **how** RAG finds external knowledge, what its core — **embeddings and vector databases** — are, and why that store becomes a new attack surface: [How RAG works internally](./rag-internals.md). It pairs well with the big picture in [AI security threat map (OWASP LLM Top 10)](../advanced/14-ai-threat-map.md).
+The next episode moves into RAG. We look at **how** RAG finds external knowledge, what its core — **embeddings and vector databases** — are, and why that store becomes a new attack surface: [Embeddings and the vector DB](./embeddings-and-vector-db.md). It pairs well with the big picture in [AI security threat map (OWASP LLM Top 10)](../advanced/14-ai-threat-map.md).
 :::

@@ -125,5 +125,5 @@ import YouTube from '@site/src/components/YouTube';
 > **오늘의 한 줄** — 모델을 믿기 전에, 무엇으로 배웠는지를 믿을 수 있어야 한다.
 
 :::tip 이어서 보기
-다음 편은 RAG 심화로 넘어갑니다. RAG가 외부 지식을 **어떻게 찾는지**, 그 핵심인 **임베딩과 벡터 데이터베이스**가 무엇인지, 그리고 그 저장소가 왜 새로운 공격 표면이 되는지를 봅니다 — [RAG 내부 동작](./rag-internals.md). 큰 그림은 [AI 보안 위협 총정리(OWASP LLM Top 10)](../advanced/14-ai-threat-map.md)와 함께 보면 좋습니다.
+다음 편은 RAG 심화로 넘어갑니다. RAG가 외부 지식을 **어떻게 찾는지**, 그 핵심인 **임베딩과 벡터 데이터베이스**가 무엇인지, 그리고 그 저장소가 왜 새로운 공격 표면이 되는지를 봅니다 — [임베딩과 벡터DB](./embeddings-and-vector-db.md). 큰 그림은 [AI 보안 위협 총정리(OWASP LLM Top 10)](../advanced/14-ai-threat-map.md)와 함께 보면 좋습니다.
 :::
