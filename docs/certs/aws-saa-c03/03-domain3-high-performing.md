@@ -67,6 +67,8 @@ import YouTube from '@site/src/components/YouTube';
 
 ## 3.2 고성능·탄력적 컴퓨팅
 
+<YouTube id="tNHxWwn9CLk" title="탄력적 컴퓨팅 — 수직/수평 확장·EC2 계열·Auto Scaling·컨테이너·서버리스 | AWS 자격증 바로 알기 #16 (SAA-C03)" />
+
 ### 인스턴스 패밀리 — 글자만 알면 반 이상
 - **T**: 버스터블(평소 낮고 가끔 급증), 저비용. **M**: 범용 균형.
 - **C**: 컴퓨팅 최적화(CPU 집약, 배치·HPC·게임 서버).

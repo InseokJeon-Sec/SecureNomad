@@ -11,6 +11,8 @@ import YouTube from '@site/src/components/YouTube';
 
 <YouTube id="z8OSp6W-vm4" title="High-Performing Storage — IOPS/throughput/latency, EBS, EFS, FSx & S3 performance | AWS Certification Essentials (SAA-C03) #15" />
 
+<YouTube id="tNHxWwn9CLk" title="Elastic Compute — vertical/horizontal scaling, EC2 families, Auto Scaling, containers & serverless | AWS Certification Essentials (SAA-C03) #16" />
+
 > Study checklist. Detailed notes to follow.
 
 - Storage: S3 classes, EBS volume types/IOPS, EFS, FSx, Storage Gateway, DataSync
