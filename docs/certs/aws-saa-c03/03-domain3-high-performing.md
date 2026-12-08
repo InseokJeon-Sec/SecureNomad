@@ -121,6 +121,8 @@ import YouTube from '@site/src/components/YouTube';
 
 ## 3.4 고성능·확장형 네트워킹
 
+<YouTube id="kzlbdcIdkXw" title="확장 네트워크 — CloudFront·Global Accelerator·Route 53, 언제 뭘 쓰나 | AWS 자격증 바로 알기 #18 (SAA-C03)" />
+
 ### CloudFront (CDN)
 - 전 세계 **엣지 로케이션**에 콘텐츠를 캐싱해 사용자 가까이에서 제공 → 지연↓, 오리진 부하↓.
 - 정적·동적 콘텐츠 모두. S3·ALB·외부 오리진 지원. WAF·서명 URL로 보호.

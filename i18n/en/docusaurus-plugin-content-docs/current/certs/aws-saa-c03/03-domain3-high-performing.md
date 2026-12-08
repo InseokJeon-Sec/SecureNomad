@@ -13,6 +13,8 @@ import YouTube from '@site/src/components/YouTube';
 
 <YouTube id="tNHxWwn9CLk" title="Elastic Compute — vertical/horizontal scaling, EC2 families, Auto Scaling, containers & serverless | AWS Certification Essentials (SAA-C03) #16" />
 
+<YouTube id="kzlbdcIdkXw" title="Scaling Networks — CloudFront, Global Accelerator & Route 53: when to use which | AWS Certification Essentials (SAA-C03) #18" />
+
 > Study checklist. Detailed notes to follow.
 
 - Storage: S3 classes, EBS volume types/IOPS, EFS, FSx, Storage Gateway, DataSync
