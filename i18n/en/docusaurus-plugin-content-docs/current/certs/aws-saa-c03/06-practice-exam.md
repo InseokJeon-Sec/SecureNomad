@@ -1,10 +1,22 @@
 ---
-title: 06. Scenario Practice Exam
-sidebar_label: 06. Practice Exam
+title: 06. Practice Exam (100 questions)
+sidebar_label: 06. Practice Exam (100)
 sidebar_position: 7
-description: Scenario-style questions across all four domains, with answers and explanations
+description: 100 new mixed-domain SAA-C03 scenario questions. Click an option to reveal the answer and explanation; your score is tracked.
 ---
 
-# Scenario Practice Exam (Set 1)
+import Quiz from '@site/src/components/Quiz';
+import questions from '@site/src/data/saa-quiz/practice-exam';
 
-> Full exam content in the Korean version: 30 scenario questions, domain-weighted (Security 30 / Resilient 26 / Performance 24 / Cost 20), with collapsible answers and a scoring guide.
+# Practice Exam — 100 Mixed-Domain Questions
+
+100 new SAA-C03-style scenario questions covering all four domains (Security · Resilience · Performance · Cost), shuffled together. (Questions are in Korean.)
+
+:::tip How to use
+- **Click an option** to reveal the correct (green) / wrong (red) choice and the explanation; the running score is shown at the top.
+- Use **다시 풀기 (Retry)** on any question to reset it.
+- Look up unfamiliar services in the **[one-line glossary](./07-glossary.md)**.
+- Scoring **80%+** is close to real exam readiness.
+:::
+
+<Quiz questions={questions} />
