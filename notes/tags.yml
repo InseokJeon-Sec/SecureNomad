@@ -1,6 +1,9 @@
 security:
   label: Security
   description: 보안 일반
+supply-chain:
+  label: Supply Chain
+  description: 공급망 보안
 it:
   label: IT
   description: IT 일반
