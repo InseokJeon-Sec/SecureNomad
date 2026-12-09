@@ -48,6 +48,7 @@ AI(특히 LLM, 대규모 언어 모델)를 개념부터 정리한다. 수식 없
 - [파인튜닝과 LoRA](./deep-dive/finetuning-lora.md) — PEFT·LoRA·QLoRA
 - [추론 최적화](./deep-dive/inference-optimization.md) — KV 캐시·양자화·배칭
 - [멀티 에이전트와 오케스트레이션](./deep-dive/multi-agent-orchestration.md) — 4패턴·역할·분해 공격·신뢰 경계·방어 4겹
+- [에이전트 메모리와 상태](./deep-dive/agent-memory-and-state.md) — 메모리 4종·움직이는 금고·메모리 인젝션·방어 4가지
 
 ### 참고
 13. [모델·제공자 지형](./reference/13-model-landscape.md)

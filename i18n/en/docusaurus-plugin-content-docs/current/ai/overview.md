@@ -48,6 +48,7 @@ AI (especially LLMs) organized from the concepts. No math; the focus is on under
 - [Fine-tuning & LoRA](/en/ai/deep-dive/finetuning-lora) — PEFT · LoRA · QLoRA
 - [Inference optimization](/en/ai/deep-dive/inference-optimization) — KV cache · quantization · batching
 - [Multi-agent & orchestration](/en/ai/deep-dive/multi-agent-orchestration) — 4 patterns · roles · decomposition attack · trust boundary · 4-layer defense
+- [Agent memory & state](/en/ai/deep-dive/agent-memory-and-state) — 4 memory types · walking vault · memory injection · 4-part defense
 
 ### Reference
 13. [Model & provider landscape](/en/ai/reference/model-landscape)

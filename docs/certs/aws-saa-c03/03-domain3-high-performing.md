@@ -151,6 +151,8 @@ import YouTube from '@site/src/components/YouTube';
 
 ## 3.5 고성능 데이터 수집·변환
 
+<YouTube id="-xlIsOCblzY" title="데이터 수집과 전송 — Kinesis·Snow·DataSync, 언제 뭘 쓰나 | AWS 자격증 바로 알기 #19 (SAA-C03)" />
+
 ### 스트리밍 — Kinesis
 - **Kinesis Data Streams**: 실시간 스트림을 **직접 소비·커스텀 처리**(순서·재처리, 샤드 관리).
 - **Kinesis Data Firehose**: 스트림을 **S3·Redshift·OpenSearch로 자동 적재**(관리형, 버퍼링·변환).

@@ -15,6 +15,8 @@ import YouTube from '@site/src/components/YouTube';
 
 <YouTube id="kzlbdcIdkXw" title="Scaling Networks — CloudFront, Global Accelerator & Route 53: when to use which | AWS Certification Essentials (SAA-C03) #18" />
 
+<YouTube id="-xlIsOCblzY" title="Data Ingestion & Transfer — Kinesis, Snow & DataSync: when to use which | AWS Certification Essentials (SAA-C03) #19" />
+
 > Study checklist. Detailed notes to follow.
 
 - Storage: S3 classes, EBS volume types/IOPS, EFS, FSx, Storage Gateway, DataSync
