@@ -17,6 +17,8 @@ import YouTube from '@site/src/components/YouTube';
 
 <YouTube id="-xlIsOCblzY" title="Data Ingestion & Transfer — Kinesis, Snow & DataSync: when to use which | AWS Certification Essentials (SAA-C03) #19" />
 
+<YouTube id="_z7wNWs1qYY" title="Performance Domain — 10-question review: EFS, io2, DAX, CloudFront & Snowball | AWS Certification Essentials (SAA-C03) #20" />
+
 > Study checklist. Detailed notes to follow.
 
 - Storage: S3 classes, EBS volume types/IOPS, EFS, FSx, Storage Gateway, DataSync

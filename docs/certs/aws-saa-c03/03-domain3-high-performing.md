@@ -172,7 +172,9 @@ import YouTube from '@site/src/components/YouTube';
 
 ## 연습문제 (Domain 3)
 
-실제 시험처럼 "요구사항 → 적합한 구성"을 고르는 연습이다. 먼저 스스로 답을 정한 뒤 해설을 펼쳐 확인한다.
+<YouTube id="_z7wNWs1qYY" title="성능 도메인 10문항 총정리 — EFS·io2·DAX·CloudFront·Snowball 한 번에 복습 | AWS 자격증 바로 알기 #20 (SAA-C03)" />
+
+실제 시험처럼 "요구사항 → 적합한 구성"을 고르는 연습이다. 먼저 스스로 답을 정한 뒤 해설을 펼쳐 확인한다. 영상 문제풀이(10문항)와 함께 보면 더 좋다.
 
 **Q1.** gp2 볼륨을 쓰는 DB가 용량은 충분한데 IOPS가 부족하다. 비용 효율적으로 성능만 올리려면?
 
