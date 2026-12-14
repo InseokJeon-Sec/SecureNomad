@@ -5,6 +5,8 @@ sidebar_position: 5
 description: SAA-C03 Domain 4 — 스토리지·컴퓨팅·DB·네트워크 비용 최적화와 비용 가시성을 시험에 바로 쓰도록 설명한다
 ---
 
+import YouTube from '@site/src/components/YouTube';
+
 # Domain 4 — 비용 최적화 아키텍처 설계 (20%)
 
 :::tip 모르는 서비스·용어가 나오면
@@ -20,6 +22,8 @@ description: SAA-C03 Domain 4 — 스토리지·컴퓨팅·DB·네트워크 비�
 ---
 
 ## 4.1 비용 최적화 스토리지
+
+<YouTube id="v1SSwtZXvsQ" title="싸게 저장했는데 요금이 더 나온다? — S3 비용 최적화와 스토리지 클래스 | AWS 자격증 바로 알기 #21 (SAA-C03)" />
 
 ### S3 스토리지 클래스 — 접근 빈도로 고른다
 

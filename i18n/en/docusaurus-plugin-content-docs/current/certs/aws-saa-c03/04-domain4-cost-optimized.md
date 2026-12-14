@@ -5,7 +5,11 @@ sidebar_position: 5
 description: SAA-C03 Cost-Optimized Architectures study items
 ---
 
+import YouTube from '@site/src/components/YouTube';
+
 # Domain 4 — Cost-Optimized Architectures (20%)
+
+<YouTube id="v1SSwtZXvsQ" title="Cost-Optimized Storage — S3 classes, lifecycle & EBS/backup cost | AWS Certification Essentials (SAA-C03) #21" />
 
 > Study checklist. Detailed notes to follow.
 

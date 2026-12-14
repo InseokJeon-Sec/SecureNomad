@@ -50,6 +50,7 @@ AI (especially LLMs) organized from the concepts. No math; the focus is on under
 - [Multi-agent & orchestration](/en/ai/deep-dive/multi-agent-orchestration) — 4 patterns · roles · decomposition attack · trust boundary · 4-layer defense
 - [Agent memory & state](/en/ai/deep-dive/agent-memory-and-state) — 4 memory types · walking vault · memory injection · 4-part defense
 - [Sandboxing & isolation](/en/ai/deep-dive/sandbox-and-isolation) — 5 isolation layers · network/credential separation · metadata blocking · 4 permission principles
+- [Inference serving & API gateway](/en/ai/deep-dive/inference-serving-and-api-gateway) — serving & gateway roles · key leakage/LLMjacking · unbounded consumption (LLM10) · multi-tenancy · 4 defenses
 
 ### Reference
 13. [Model & provider landscape](/en/ai/reference/model-landscape)
