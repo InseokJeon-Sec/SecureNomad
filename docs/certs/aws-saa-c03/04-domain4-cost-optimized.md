@@ -51,6 +51,8 @@ import YouTube from '@site/src/components/YouTube';
 
 ## 4.2 비용 최적화 컴퓨팅 — 요금 모델이 핵심
 
+<YouTube id="8X-37CADJI4" title="컴퓨팅 비용, 어디서 얼마나 줄이나 — 구매 옵션과 Spot·라이트사이징 | AWS 자격증 바로 알기 #22 (SAA-C03)" />
+
 | 모델 | 할인 | 약정 | 적합 |
 |---|---|---|---|
 | **On-Demand** | 없음 | 없음 | 단기·예측 불가·테스트 |

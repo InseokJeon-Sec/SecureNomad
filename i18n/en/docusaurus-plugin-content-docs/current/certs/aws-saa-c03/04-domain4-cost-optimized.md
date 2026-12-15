@@ -11,6 +11,8 @@ import YouTube from '@site/src/components/YouTube';
 
 <YouTube id="v1SSwtZXvsQ" title="Cost-Optimized Storage — S3 classes, lifecycle & EBS/backup cost | AWS Certification Essentials (SAA-C03) #21" />
 
+<YouTube id="8X-37CADJI4" title="Cost-Optimized Compute — purchase options, Spot & right-sizing | AWS Certification Essentials (SAA-C03) #22" />
+
 > Study checklist. Detailed notes to follow.
 
 - Storage cost: S3 lifecycle/Intelligent-Tiering, EBS right-sizing, data transfer

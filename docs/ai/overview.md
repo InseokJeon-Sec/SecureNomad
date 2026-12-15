@@ -51,6 +51,7 @@ AI(특히 LLM, 대규모 언어 모델)를 개념부터 정리한다. 수식 없
 - [에이전트 메모리와 상태](./deep-dive/agent-memory-and-state.md) — 메모리 4종·움직이는 금고·메모리 인젝션·방어 4가지
 - [샌드박스와 격리 설계](./deep-dive/sandbox-and-isolation.md) — 격리 5층위·네트워크/자격증명 분리·메타데이터 차단·권한 설계 4원칙
 - [추론 서빙과 API 게이트웨이](./deep-dive/inference-serving-and-api-gateway.md) — 추론 서빙·게이트웨이 역할·키 유출/LLMjacking·무제한 소비(LLM10)·멀티테넌시·방어 4가지
+- [모델 허브와 공급망](./deep-dive/model-hub-and-supply-chain.md) — 공급망 구성요소·pickle vs safetensors·악성/변조 모델(LLM03)·trust_remote_code·방어 4가지
 
 ### 참고
 13. [모델·제공자 지형](./reference/13-model-landscape.md)
