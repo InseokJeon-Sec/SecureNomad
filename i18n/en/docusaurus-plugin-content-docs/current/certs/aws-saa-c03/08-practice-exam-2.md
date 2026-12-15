@@ -1,6 +1,6 @@
 ---
-title: 06. Practice Exam Set 2 (Advanced, 100)
-sidebar_label: 06. Practice Exam Set 2 (Advanced)
+title: Practice Exam — Set 2 (Advanced, 100)
+sidebar_label: Practice Exam Set 2 (Advanced)
 sidebar_position: 7.5
 description: 100 advanced mixed-domain SAA-C03 scenario questions (Set 2), a notch harder than the real exam. Click an option to reveal the answer and explanation; your score is tracked.
 ---

@@ -1,6 +1,6 @@
 ---
-title: 06. 종합 모의고사 (100문항)
-sidebar_label: 06. 모의고사 (100문항)
+title: 모의고사 Set 1 (100문항)
+sidebar_label: 모의고사 Set 1
 sidebar_position: 7
 description: SAA-C03 4개 도메인을 섞은 신규 시나리오 100문항. 보기를 클릭하면 정답·해설이 즉시 표시되고 점수가 집계된다.
 ---
@@ -8,7 +8,7 @@ description: SAA-C03 4개 도메인을 섞은 신규 시나리오 100문항. 보
 import Quiz from '@site/src/components/Quiz';
 import questions from '@site/src/data/saa-quiz/practice-exam';
 
-# 종합 모의고사 — 도메인 혼합 100문항
+# 종합 모의고사 Set 1 — 도메인 혼합 100문항
 
 실제 SAA-C03 스타일의 **신규** 시나리오 **100문항**이다. 네 도메인(보안 · 복원력 · 성능 · 비용)을 **섞어서** 출제했다.
 

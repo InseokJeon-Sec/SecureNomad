@@ -1,6 +1,6 @@
 ---
-title: 06. Practice Exam (100 questions)
-sidebar_label: 06. Practice Exam (100)
+title: Practice Exam — Set 1 (100 questions)
+sidebar_label: Practice Exam Set 1
 sidebar_position: 7
 description: 100 new mixed-domain SAA-C03 scenario questions. Click an option to reveal the answer and explanation; your score is tracked.
 ---
@@ -8,7 +8,7 @@ description: 100 new mixed-domain SAA-C03 scenario questions. Click an option to
 import Quiz from '@site/src/components/Quiz';
 import questions from '@site/src/data/saa-quiz/practice-exam';
 
-# Practice Exam — 100 Mixed-Domain Questions
+# Practice Exam Set 1 — 100 Mixed-Domain Questions
 
 100 new SAA-C03-style scenario questions covering all four domains (Security · Resilience · Performance · Cost), shuffled together. (Questions are in Korean.)
 

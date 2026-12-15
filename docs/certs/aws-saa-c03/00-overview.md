@@ -46,7 +46,9 @@ import YouTube from '@site/src/components/YouTube';
 - [Domain 3 — 고성능 아키텍처 설계](./domain3-high-performing)
 - [Domain 4 — 비용 최적화 아키텍처 설계](./domain4-cost-optimized)
 - [05. 보충 — 빈출 변두리 서비스](./supplement)
-- [06. 시나리오 모의고사](./practice-exam)
+- [모의고사 Set 1 (100문항)](./practice-exam)
+- [모의고사 Set 2 (심화 100문항)](./practice-exam-2)
+- [모의고사 Set 3 (100문항)](./practice-exam-3)
 - [07. 서비스·용어 한 줄 사전](./glossary)
 
 :::tip 작성 현황

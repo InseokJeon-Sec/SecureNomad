@@ -1,6 +1,6 @@
 ---
-title: 06. 모의고사 Set 2 (심화 100문항)
-sidebar_label: 06. 모의고사 Set 2 (심화)
+title: 모의고사 Set 2 (심화 100문항)
+sidebar_label: 모의고사 Set 2 (심화)
 sidebar_position: 7.5
 description: SAA-C03 4개 도메인 혼합 심화 100문항(Set 2). 실제 시험 수준보다 한 단계 높은 난이도. 보기를 클릭하면 정답·해설이 즉시 표시되고 점수가 집계된다.
 ---
