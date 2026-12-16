@@ -70,6 +70,8 @@ import YouTube from '@site/src/components/YouTube';
 
 ## 4.3 비용 최적화 데이터베이스
 
+<YouTube id="nJMZeJq8300" title="상시 켜 두면 새는 DB 비용 — RDS·Aurora·DynamoDB 비용 최적화 | AWS 자격증 바로 알기 #23 (SAA-C03)" />
+
 - **Aurora Serverless / RDS**: 부하가 간헐적이면 Serverless로 유휴 비용 절감. 꾸준하면 예약형(RI) DB 인스턴스.
 - **DynamoDB 용량 모드**: 예측 가능한 꾸준한 부하 → **프로비전드(+오토스케일)** 가 온디맨드보다 저렴. 간헐·예측 불가 → 온디맨드.
 - **읽기 복제본·캐싱**: ElastiCache/DAX로 읽기를 흡수하면 더 큰 DB 인스턴스로 올리는 것보다 쌀 수 있다.

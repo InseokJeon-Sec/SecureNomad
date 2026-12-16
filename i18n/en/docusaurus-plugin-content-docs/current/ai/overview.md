@@ -52,6 +52,7 @@ AI (especially LLMs) organized from the concepts. No math; the focus is on under
 - [Sandboxing & isolation](/en/ai/deep-dive/sandbox-and-isolation) — 5 isolation layers · network/credential separation · metadata blocking · 4 permission principles
 - [Inference serving & API gateway](/en/ai/deep-dive/inference-serving-and-api-gateway) — serving & gateway roles · key leakage/LLMjacking · unbounded consumption (LLM10) · multi-tenancy · 4 defenses
 - [Model hubs & supply chain](/en/ai/deep-dive/model-hub-and-supply-chain) — supply-chain components · pickle vs safetensors · malicious/tampered models (LLM03) · trust_remote_code · 4 defenses
+- [AI threat model overview](/en/ai/deep-dive/threat-model-overview) — five layers · attack surface · common axes · trust boundary · five threat-modeling questions
 
 ### Reference
 13. [Model & provider landscape](/en/ai/reference/model-landscape)

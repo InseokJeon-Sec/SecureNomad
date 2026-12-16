@@ -13,6 +13,8 @@ import YouTube from '@site/src/components/YouTube';
 
 <YouTube id="8X-37CADJI4" title="Cost-Optimized Compute — purchase options, Spot & right-sizing | AWS Certification Essentials (SAA-C03) #22" />
 
+<YouTube id="nJMZeJq8300" title="Cost-Optimized Databases — RDS commitments, Aurora Serverless v2 & DynamoDB capacity | AWS Certification Essentials (SAA-C03) #23" />
+
 > Study checklist. Detailed notes to follow.
 
 - Storage cost: S3 lifecycle/Intelligent-Tiering, EBS right-sizing, data transfer
