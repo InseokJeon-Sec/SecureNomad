@@ -263,6 +263,7 @@ const config = {
               {type: 'doc', docId: 'security/ai-for-security/overview', label: 'AI for Security'},
               {type: 'doc', docId: 'security/ai-security-assessment/overview', label: 'Securing AI'},
               {type: 'doc', docId: 'security/pki-certificates/overview', label: 'PKI · Certificates'},
+              {type: 'doc', docId: 'security/patch-first/overview', label: 'Patch First'},
             ],
           },
           {type: 'docSidebar', sidebarId: 'labSidebar', position: 'left', label: 'Lab'},
