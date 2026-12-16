@@ -251,7 +251,6 @@ const config = {
         },
         items: [
           {to: '/news', label: 'News', position: 'left'},
-          {href: 'https://patch.securenomad.kr/', label: 'Patch First', position: 'left', target: '_blank', rel: 'noopener noreferrer', className: 'navbar-patchfirst-link'},
           {type: 'docSidebar', sidebarId: 'itSidebar', position: 'left', label: 'IT'},
           {type: 'docSidebar', sidebarId: 'aiSidebar', position: 'left', label: 'AI'},
           {
@@ -270,6 +269,7 @@ const config = {
           {type: 'docSidebar', sidebarId: 'certsSidebar', position: 'left', label: 'Certs'},
           {type: 'docSidebar', sidebarId: 'topicsSidebar', position: 'left', label: 'Topics'},
           {to: '/notes', label: 'Notes', position: 'left'},
+          {href: 'https://patch.securenomad.kr/', label: 'Patch First', position: 'left', target: '_blank', rel: 'noopener noreferrer', className: 'navbar-patchfirst-link'},
           {type: 'localeDropdown', position: 'right'},
           {to: '/about', label: 'Profile', position: 'right'},
           {
