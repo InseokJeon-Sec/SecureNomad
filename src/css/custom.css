@@ -371,6 +371,25 @@ code {
   font-size: 0.85em;
 }
 
+/* ===== 상단 Patch First 링크 (외부 사이트 — 강조 pill + 외부 화살표 유지) ===== */
+.navbar-patchfirst-link {
+  color: var(--ifm-color-primary);
+  font-weight: 600;
+  border: 1px solid var(--ifm-color-primary);
+  border-radius: 6px;
+  padding: 0.25rem 0.6rem !important;
+  margin: 0 0.15rem;
+}
+.navbar-patchfirst-link:hover {
+  background: var(--ifm-color-primary);
+  color: #fff;
+}
+.navbar-patchfirst-link::before {
+  content: '🛡';
+  margin-right: 0.3rem;
+  font-size: 0.85em;
+}
+
 /* ===== 유튜브 영상 임베드 (반응형 16:9) ===== */
 .yt-embed {
   position: relative;
