@@ -116,7 +116,7 @@ const config = {
   trailingSlash: false,
 
   organizationName: 'InseokJeon-Sec',
-  projectName: 'SecureNomad',
+  projectName: 'securenomad-wiki',
 
   onBrokenLinks: 'throw',
 
