@@ -381,6 +381,17 @@ code {
   color: var(--ifm-color-primary-dark);
 }
 
+/* ===== 본문 이미지(다이어그램·스크린샷) 프레이밍 =====
+   다이어그램 다수가 다크 패널 배경으로 제작됨 → 라이트 기본 배경에서
+   테두리·둥근 모서리로 감싸 '의도된 도판'으로 보이게 한다. */
+.markdown img {
+  border-radius: 10px;
+  border: 1px solid var(--ifm-color-emphasis-200);
+}
+[data-theme='dark'] .markdown img {
+  border-color: var(--ifm-color-emphasis-300);
+}
+
 /* ===== 유튜브 영상 임베드 (반응형 16:9) ===== */
 .yt-embed {
   position: relative;

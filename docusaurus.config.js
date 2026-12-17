@@ -223,8 +223,9 @@ const config = {
           {tagName: 'link', rel: 'manifest', href: '/manifest.json'},
           {tagName: 'meta', name: 'theme-color', content: '#2f6fb3'},
           {tagName: 'meta', name: 'apple-mobile-web-app-capable', content: 'yes'},
-          {tagName: 'meta', name: 'apple-mobile-web-app-status-bar-style', content: 'black-translucent'},
-          {tagName: 'link', rel: 'apple-touch-icon', href: '/img/logo192.png'},
+          {tagName: 'meta', name: 'apple-mobile-web-app-status-bar-style', content: 'black'},
+          {tagName: 'meta', name: 'apple-mobile-web-app-title', content: 'SN Wiki'},
+          {tagName: 'link', rel: 'apple-touch-icon', href: '/img/app-180.png'},
         ],
       },
     ],
@@ -240,7 +241,7 @@ const config = {
         {name: 'naver-site-verification', content: '0d19a96a355dc5842307a811d9a57ccf53438376'},
       ],
       colorMode: {
-        defaultMode: 'dark',
+        defaultMode: 'light',
         respectPrefersColorScheme: false,
       },
       navbar: {
