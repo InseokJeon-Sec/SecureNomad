@@ -163,7 +163,7 @@ const config = {
         },
         sitemap: {
           // 영어 사이트의 Notes는 한국어 글과 같은 내용이므로 영어 사이트맵에서 제외
-          ignorePatterns: isKorean ? [] : ['/en/notes', '/en/notes/**', '/en/news', '/en/news/**'],
+          ignorePatterns: isKorean ? ['/about'] : ['/en/about', '/en/notes', '/en/notes/**', '/en/news', '/en/news/**'],
           lastmod: 'date',             // 검색엔진에 문서 수정일 전달
           changefreq: 'weekly',
           priority: 0.5,
@@ -272,7 +272,7 @@ const config = {
           {to: '/notes', label: 'Notes', position: 'left'},
           {href: 'https://patch.securenomad.kr/', label: 'Patch First', position: 'left', target: '_blank', rel: 'noopener noreferrer', className: 'navbar-patchfirst-link'},
           {type: 'localeDropdown', position: 'right'},
-          {to: '/about', label: 'Profile', position: 'right'},
+          {href: isKorean ? 'https://securenomad.kr/about' : 'https://securenomad.kr/en/about', target: '_self', label: 'Profile', position: 'right'},
           {
             href: 'https://securenomad-private.pages.dev',
             label: 'Private',

@@ -1,59 +1,17 @@
 ---
 title: Profile
-description: Inseok Jeon — 침해대응·보안관제·보안 거버넌스 20년의 보안 실무자이자 건국대 정보통신대학원 겸임교수.
+description: SecureNomad 프로필 페이지는 securenomad.kr/about으로 옮겼습니다.
 ---
 
-# Inseok Jeon
+import Head from '@docusaurus/Head';
 
-<p className="home-tagline">보안 현장과 강의실을 함께 지켜온 20년차 보안 실무자</p>
+<Head>
+  <meta httpEquiv="refresh" content="0; url=https://securenomad.kr/about" />
+  <link rel="canonical" href="https://securenomad.kr/about" />
+</Head>
 
-<p>
-<span className="badge badge--gray">보안 실무 20년</span>
-<span className="badge badge--blue">건국대 겸임교수</span>
-<span className="badge badge--purple">CISSP · CISA</span>
-<span className="badge badge--green">정보보호 논문 8편</span>
-</p>
+{/* 프로필 본문은 대문 사이트(securenomad-home의 profile.json)에서 관리한다. 이 페이지는 예전 주소로 들어온 사람을 넘겨 준다. */}
 
-침해사고 대응과 보안관제로 보안 일을 시작해, 지금은 글로벌 제조 기업의 보안을 총괄하고 있습니다. 2017년부터는 건국대학교 정보통신대학원에서 겸임교수로 석·박사 과정을 가르칩니다. 현장에서 부딪힌 문제를 강의로 정리하고, 강의에서 정리한 내용을 다시 현장에 적용하는 일을 오래 반복해 왔습니다.
+# Profile
 
-기술적 보안과 관리적 보안 어느 한쪽에 치우치지 않는 것을 가장 중요하게 생각합니다. 탐지·대응 같은 기술도, 거버넌스·인증 같은 관리도 결국 한 조직의 보안을 지탱하는 두 다리라고 보기 때문입니다.
-
-## 지금 하는 일
-
-- **한국IBM · IBM Security, Security Manager (2018년~현재)** — 글로벌 제조 기업의 보안 총괄 PM. SOC·OT 보안 운영, 전사 침해사고 대응, 클라우드·엔드포인트 보안, ISMS·ISO 27001 대응.
-- **건국대학교 정보통신대학원 · 겸임교수 (2017년~현재)** — 사이버 보안 대응 체계, 클라우드 보안, 네트워크 보안, 최신 해킹 사례 분석을 석·박사 과정에서 강의.
-
-## 거쳐온 길
-
-- **AhnLab CERT, 선임연구원 (2009–2018, 9년)** — 공공·금융·게임·인터넷 기업 25여 개 대형 사이트의 보안관제를 PM·QM으로 담당. 침해 탐지·대응, 관제 체계 구축 컨설팅, 침해사고 대응 프로세스 수립.
-- **개인정보 보호 담당 (2006–2009, 3년 6개월)** — 개인정보 처리방침과 수집·이용·파기 프로세스 수립, 임직원 교육, 감사 대응.
-
-## 연구 · 학력
-
-- 건국대학교 정보통신대학원 석사 (정보보안)
-- 정보보호학회논문지 등에 논문 8편 (KCI급 5편) — 의료 랜섬웨어 대응, 스마트팩토리 보안 교육과정, SIEM 취약점 탐지 모델, 원격의료 위험평가, 공급망 위험관리, DevOps 보안 등
-
-## 자격
-
-| 자격증 | 발급 기관 |
-|---|---|
-| CISSP | ISC2 |
-| CISA | ISACA |
-| ISO 27001 Lead Auditor | IRCA |
-| AWS Certified Cloud Practitioner | AWS |
-
-## 대외 활동 · 강연
-
-- 서울특별시 IT신기술 거버넌스단 메타버스 분야 전문위원 (2022–2023)
-- 스마트의료보안포럼 운영위원회 간사 — 표준안 작성, 강연 (2014–2023)
-- SecureHUB 보안 프로보노 — 공공 대상 웹 취약점 진단 (2015–2018)
-- 한이음 멘토링 프로젝트 멘토 (2019)
-- Secure Korea 2017, 스마트의료 정보보호 컨퍼런스 2018·2019 발표
-
-## 연락
-
-새로운 기회나 협업 제안은 이메일로 편하게 연락 주세요.
-
-- Email: [securenomad@naver.com](mailto:securenomad@naver.com)
-
-{/* LinkedIn, 프로필 사진 등은 추후 업데이트 */}
+프로필 페이지를 옮겼습니다. 자동으로 이동하지 않으면 다음 주소를 눌러 주세요. [securenomad.kr/about](https://securenomad.kr/about)
