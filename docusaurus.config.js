@@ -273,12 +273,6 @@ const config = {
           {href: 'https://patch.securenomad.kr/', label: 'Patch First', position: 'left', target: '_blank', rel: 'noopener noreferrer', className: 'navbar-patchfirst-link'},
           {type: 'localeDropdown', position: 'right'},
           {href: isKorean ? 'https://securenomad.kr/about' : 'https://securenomad.kr/en/about', target: '_self', label: 'Profile', position: 'right'},
-          {
-            href: 'https://securenomad-private.pages.dev',
-            label: 'Private',
-            position: 'right',
-            className: 'navbar-private-link',
-          },
         ],
       },
       footer: {

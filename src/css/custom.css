@@ -372,16 +372,6 @@ code {
   margin-bottom: 1.6rem;
 }
 
-/* ===== 상단 Private 링크 (외부 링크 아이콘 대신 자물쇠) ===== */
-.navbar-private-link svg {
-  display: none;
-}
-.navbar-private-link::before {
-  content: '🔒';
-  margin-right: 0.3rem;
-  font-size: 0.85em;
-}
-
 /* ===== 상단 Patch First 링크 (외부 사이트 — 강조 pill + 외부 화살표 유지) ===== */
 .navbar-patchfirst-link {
   color: var(--ifm-color-primary);
