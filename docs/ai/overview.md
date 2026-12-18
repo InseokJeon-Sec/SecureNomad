@@ -54,6 +54,7 @@ AI(특히 LLM, 대규모 언어 모델)를 개념부터 정리한다. 수식 없
 - [모델 허브와 공급망](./deep-dive/model-hub-and-supply-chain.md) — 공급망 구성요소·pickle vs safetensors·악성/변조 모델(LLM03)·trust_remote_code·방어 4가지
 - [AI 위협 모델 전체 조망](./deep-dive/threat-model-overview.md) — 5개 레이어·공격 표면·공통 축·신뢰 경계·위협 모델링 5질문
 - [OWASP LLM Top 10 ① (LLM01–05)](./deep-dive/owasp-llm-top10-llm01-05.md) — 전체 지도·인젝션·민감정보 노출·공급망·포이즈닝·출력 처리·방어 관점
+- [OWASP LLM Top 10 ② (LLM06–10)](./deep-dive/owasp-llm-top10-llm06-10.md) — 과도한 자율성·시스템 프롬프트 유출·벡터·임베딩 약점·잘못된 정보·무제한 소비·전체 매핑
 
 ### 참고
 13. [모델·제공자 지형](./reference/13-model-landscape.md)

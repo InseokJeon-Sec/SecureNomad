@@ -54,6 +54,7 @@ AI (especially LLMs) organized from the concepts. No math; the focus is on under
 - [Model hubs & supply chain](/en/ai/deep-dive/model-hub-and-supply-chain) — supply-chain components · pickle vs safetensors · malicious/tampered models (LLM03) · trust_remote_code · 4 defenses
 - [AI threat model overview](/en/ai/deep-dive/threat-model-overview) — five layers · attack surface · common axes · trust boundary · five threat-modeling questions
 - [OWASP LLM Top 10 ① (LLM01–05)](/en/ai/deep-dive/owasp-llm-top10-llm01-05) — the whole map · injection · sensitive-info disclosure · supply chain · poisoning · output handling · defensive view
+- [OWASP LLM Top 10 ② (LLM06–10)](/en/ai/deep-dive/owasp-llm-top10-llm06-10) — excessive agency · system prompt leakage · vector & embedding weaknesses · misinformation · unbounded consumption · full mapping
 
 ### Reference
 13. [Model & provider landscape](/en/ai/reference/model-landscape)
