@@ -13,11 +13,6 @@ import RecentPosts from '@site/src/components/RecentPosts';
 <p className="home-tagline">&gt;_ IT · AI · Security</p>
 
 <div className="home-cards">
-  <a className="home-card" href="https://news.securenomad.kr/">
-    <span className="home-card__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8"><path d="M4 5h13v14H5a2 2 0 0 1-2-2V7" /><path d="M17 8h3v9a2 2 0 0 1-2 2" /><path d="M7 9h7M7 13h7M7 17h4" /></svg></span>
-    <span className="home-card__title">News →</span>
-    <span className="home-card__desc">보안 뉴스와 주간 브리핑</span>
-  </a>
   <a className="home-card" href="/it">
     <span className="home-card__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8"><rect x="3" y="4" width="18" height="16" rx="2" /><path d="M7 9l3 3-3 3M13 15h4" /></svg></span>
     <span className="home-card__title">IT →</span>
@@ -47,11 +42,6 @@ import RecentPosts from '@site/src/components/RecentPosts';
     <span className="home-card__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8"><path d="M12 6c-2-1.3-5-1.8-8-1v13c3-.8 6-.3 8 1 2-1.3 5-1.8 8-1V5c-3-.8-6-.3-8 1z"/><path d="M12 6v13"/></svg></span>
     <span className="home-card__title">Topics →</span>
     <span className="home-card__desc">분야별로 정리하는 공부용 토픽 노트</span>
-  </a>
-  <a className="home-card" href="https://news.securenomad.kr/notes">
-    <span className="home-card__icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8"><path d="M5 4h10l4 4v12a0 0 0 0 1 0 0H5a0 0 0 0 1 0 0z" /><path d="M14 4v5h5M8 13h7M8 17h5" /></svg></span>
-    <span className="home-card__title">Notes →</span>
-    <span className="home-card__desc">보안 · IT · AI 이슈를 그때그때 기록하는 메모</span>
   </a>
 </div>
 
