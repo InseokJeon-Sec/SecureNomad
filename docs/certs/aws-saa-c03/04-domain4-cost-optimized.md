@@ -93,6 +93,10 @@ import YouTube from '@site/src/components/YouTube';
 
 ## 4.5 비용 가시성·거버넌스
 
+<YouTube id="d5fratqPyCQ" title="비용 10문제로 끝내기 + 비용 관리 도구 총정리 (SAA-C03 완결) | AWS 자격증 바로 알기 #25 (SAA-C03)" />
+
+> 비용 관리 도구를 '보이게·막게·줄이게'로 정리하고, Domain 4 전 범위를 10문항으로 점검하는 시리즈 완결 편이다.
+
 | 도구 | 용도 |
 |---|---|
 | **Cost Explorer** | 비용·사용 추세 시각화·분석, 예측 |

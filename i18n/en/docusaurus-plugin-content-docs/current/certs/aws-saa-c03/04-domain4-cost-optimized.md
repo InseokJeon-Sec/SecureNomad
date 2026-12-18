@@ -17,6 +17,8 @@ import YouTube from '@site/src/components/YouTube';
 
 <YouTube id="lEjnn83MIHs" title="Cost-Optimized Networking — data transfer, NAT vs endpoints & CloudFront | AWS Certification Essentials (SAA-C03) #24" />
 
+<YouTube id="d5fratqPyCQ" title="Cost tools & 10-question review — Domain 4 wrap-up (SAA-C03 finale) | AWS Certification Essentials (SAA-C03) #25" />
+
 > Study checklist. Detailed notes to follow.
 
 - Storage cost: S3 lifecycle/Intelligent-Tiering, EBS right-sizing, data transfer
