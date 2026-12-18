@@ -194,7 +194,6 @@ const config = {
           src: 'img/logo.svg',
         },
         items: [
-          {href: 'https://news.securenomad.kr/', label: 'News', position: 'left', target: '_self'},
           {type: 'docSidebar', sidebarId: 'itSidebar', position: 'left', label: 'IT'},
           {type: 'docSidebar', sidebarId: 'aiSidebar', position: 'left', label: 'AI'},
           {
