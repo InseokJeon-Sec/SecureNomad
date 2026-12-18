@@ -1,4 +1,4 @@
-import React from 'react';
+import React, {useEffect} from 'react';
 import clsx from 'clsx';
 import Link from '@docusaurus/Link';
 import useDocusaurusContext from '@docusaurus/useDocusaurusContext';
@@ -8,6 +8,16 @@ export default function NotFoundContent({className}) {
   const {i18n} = useDocusaurusContext();
   const en = i18n.currentLocale !== 'ko';
   const home = en ? '/en/' : '/';
+
+  // News·Notes는 2026-12 news.securenomad.kr로 옮겼다. 글마다 넘기는 페이지가 있지만,
+  // 태그·페이지 번호처럼 목록에 없는 옛 주소도 새 사이트의 같은 자리로 보낸다.
+  useEffect(() => {
+    const m = window.location.pathname.match(/^(?:\/en)?\/(news|notes)(\/.*)?$/);
+    if (!m) return;
+    const rest = (m[2] || '').replace(/\/$/, '');
+    const to = m[1] === 'news' ? rest || '/' : `/notes${rest}`;
+    window.location.replace(`https://news.securenomad.kr${to}${window.location.hash}`);
+  }, []);
   return (
     <main className={clsx('container margin-vert--xl', className)}>
       <div className="notfound">

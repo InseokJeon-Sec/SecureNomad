@@ -9,30 +9,8 @@ import fs from 'node:fs';
 import path from 'node:path';
 import {execFileSync} from 'node:child_process';
 
-// 첫 화면 '최근 업데이트'용: notes/news 최신 글 + 전체 문서의 최근 변경을 전역 데이터로 주입
+// 첫 화면 '최근 변경'용: 전체 문서의 최근 변경을 전역 데이터로 주입
 function recentPostsPlugin(context) {
-  function read(dir, base, limit) {
-    const abs = path.join(context.siteDir, dir);
-    let files = [];
-    try { files = fs.readdirSync(abs); } catch (e) { return []; }
-    const items = files
-      .filter((f) => /^\d{4}-\d{2}-\d{2}-.+\.mdx?$/.test(f))
-      .map((f) => {
-        const m = f.match(/^(\d{4})-(\d{2})-(\d{2})-(.+)\.mdx?$/);
-        const raw = fs.readFileSync(path.join(abs, f), 'utf8');
-        const tm = raw.match(/^title:\s*(.+?)\s*$/m);
-        let title = tm ? tm[1].trim() : m[4];
-        title = title.replace(/^['"]|['"]$/g, '');
-        return {
-          title,
-          date: `${m[1]}-${m[2]}-${m[3]}`,
-          permalink: `/${base}/${m[1]}/${m[2]}/${m[3]}/${m[4]}`,
-        };
-      });
-    items.sort((a, b) => (a.date < b.date ? 1 : -1));
-    return items.slice(0, limit);
-  }
-
   // 소스 파일의 마지막 git 커밋 날짜(YYYY-MM-DD). 실패 시 파일 수정시각으로 대체.
   function lastChanged(absFile) {
     try {
@@ -89,14 +67,26 @@ function recentPostsPlugin(context) {
 
   return {
     name: 'recent-posts',
-    async loadContent() {
-      return {
-        news: read('news', 'news', 4),
-        notes: read('notes', 'notes', 4),
-      };
+    async contentLoaded({actions}) {
+      actions.setGlobalData({changes: recentDocs(6)});
     },
-    async contentLoaded({content, actions}) {
-      actions.setGlobalData({...content, changes: recentDocs(4)});
+  };
+}
+
+// News·Notes를 news.securenomad.kr로 옮긴 뒤(2026-12), 옛 주소로 들어온 사람을 새 주소로 넘긴다.
+// 글마다 페이지를 만들고(src/moved-to-news.json), 목록에 없는 /news·/notes 주소는 404 화면이 넘긴다(src/theme/NotFound).
+function movedToNewsPlugin(context) {
+  const moved = JSON.parse(fs.readFileSync(path.join(context.siteDir, 'src/moved-to-news.json'), 'utf8'));
+  const esc = (s) => s.replace(/&/g, '&amp;').replace(/"/g, '&quot;').replace(/</g, '&lt;');
+  return {
+    name: 'moved-to-news',
+    async postBuild({outDir}) {
+      if (!isKorean) return;
+      for (const [from, to] of Object.entries(moved)) {
+        const file = path.join(outDir, from + '.html');
+        fs.mkdirSync(path.dirname(file), {recursive: true});
+        fs.writeFileSync(file, `<!doctype html><html lang="ko"><head><meta charset="utf-8"><title>SecureNomad News로 옮겼습니다</title><link rel="canonical" href="${esc(to)}"><meta name="robots" content="noindex"><meta http-equiv="refresh" content="0; url=${esc(to)}"><script>location.replace(${JSON.stringify(to)}+location.hash)</script></head><body><p>이 글은 <a href="${esc(to)}">${esc(to)}</a>로 옮겼습니다.</p></body></html>`);
+      }
     },
   };
 }
@@ -139,31 +129,10 @@ const config = {
           sidebarPath: './sidebars.js',
           showLastUpdateTime: false,   // 문서 하단 '최종 수정' 표기 끔(홈의 '최근 변경' 칼럼으로 대체)
         },
-        blog: {                        // Notes (날짜순 이슈 메모, 번역 없이 한국어로 표시)
-          path: 'notes',
-          routeBasePath: 'notes',
-          blogTitle: 'Notes',
-          blogDescription: '보안 · IT · AI 이슈를 그때그때 기록하는 메모',
-          blogSidebarTitle: isKorean ? '최근 노트' : 'Recent notes',
-          blogSidebarCount: 'ALL',
-          postsPerPage: 10,
-          showReadingTime: false,       // 예상 읽기 시간 표시 끄기
-          showLastUpdateTime: true,
-          authorsMapPath: 'authors.yml',
-          tags: 'tags.yml',
-          onInlineTags: 'warn',
-          onInlineAuthors: 'warn',
-          onUntruncatedBlogPosts: 'warn',
-          feedOptions: {
-            type: ['rss', 'atom'],
-            title: 'SecureNomad Notes',
-            description: '보안 · IT · AI 이슈 메모',
-            language: 'ko',
-          },
-        },
+        blog: false,                   // News·Notes는 2026-12 news.securenomad.kr로 옮김
         sitemap: {
           // 영어 사이트의 Notes는 한국어 글과 같은 내용이므로 영어 사이트맵에서 제외
-          ignorePatterns: isKorean ? ['/about'] : ['/en/about', '/en/notes', '/en/notes/**', '/en/news', '/en/news/**'],
+          ignorePatterns: isKorean ? ['/about'] : ['/en/about'],
           lastmod: 'date',             // 검색엔진에 문서 수정일 전달
           changefreq: 'weekly',
           priority: 0.5,
@@ -182,33 +151,7 @@ const config = {
 
   plugins: [
     recentPostsPlugin,
-    [
-      '@docusaurus/plugin-content-blog',
-      /** @type {import('@docusaurus/plugin-content-blog').Options} */
-      ({
-        id: 'news',                    // 두 번째 블로그: 보안 뉴스 (주간 브리핑 등)
-        path: 'news',
-        routeBasePath: 'news',
-        blogTitle: 'News',
-        blogDescription: '주간 보안 브리핑과 보안 뉴스 정리',
-        blogSidebarTitle: isKorean ? '최근 뉴스' : 'Recent news',
-        blogSidebarCount: 'ALL',
-        postsPerPage: 10,
-        showReadingTime: false,
-        showLastUpdateTime: true,
-        authorsMapPath: 'authors.yml',
-        tags: 'tags.yml',
-        onInlineTags: 'warn',
-        onInlineAuthors: 'warn',
-        onUntruncatedBlogPosts: 'warn',
-        feedOptions: {
-          type: ['rss', 'atom'],
-          title: 'SecureNomad News',
-          description: '주간 보안 브리핑과 보안 뉴스 정리',
-          language: 'ko',
-        },
-      }),
-    ],
+    movedToNewsPlugin,
     [
       '@docusaurus/plugin-pwa',
       {
@@ -251,7 +194,7 @@ const config = {
           src: 'img/logo.svg',
         },
         items: [
-          {to: '/news', label: 'News', position: 'left'},
+          {href: 'https://news.securenomad.kr/', label: 'News', position: 'left', target: '_self'},
           {type: 'docSidebar', sidebarId: 'itSidebar', position: 'left', label: 'IT'},
           {type: 'docSidebar', sidebarId: 'aiSidebar', position: 'left', label: 'AI'},
           {
@@ -270,7 +213,6 @@ const config = {
           {type: 'docSidebar', sidebarId: 'labSidebar', position: 'left', label: 'Lab'},
           {type: 'docSidebar', sidebarId: 'certsSidebar', position: 'left', label: 'Certs'},
           {type: 'docSidebar', sidebarId: 'topicsSidebar', position: 'left', label: 'Topics'},
-          {to: '/notes', label: 'Notes', position: 'left'},
           {href: 'https://patch.securenomad.kr/', label: 'Patch First', position: 'left', target: '_blank', rel: 'noopener noreferrer', className: 'navbar-patchfirst-link'},
           {type: 'localeDropdown', position: 'right'},
           {href: isKorean ? 'https://securenomad.kr/about' : 'https://securenomad.kr/en/about', target: '_self', label: 'Profile', position: 'right'},

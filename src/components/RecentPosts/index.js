@@ -31,17 +31,13 @@ export default function RecentPosts() {
   const data = usePluginData('recent-posts') || {};
   const {i18n} = useDocusaurusContext();
   const en = i18n.currentLocale !== 'ko';
-  const news = data.news || [];
-  const notes = data.notes || [];
-  const changes = data.changes || [];
-  if (news.length === 0 && notes.length === 0 && changes.length === 0) return null;
+  const changes = data.changes || [];   // News·Notes는 news.securenomad.kr로 옮겼다(2026-12)
+  if (changes.length === 0) return null;
   return (
     <section className="recent">
       <h2 className="recent__heading">{en ? 'Latest' : '최근 업데이트'}</h2>
       <div className="recent-grid">
-        <Column title="News" moreLabel={en ? 'All →' : '전체 보기 →'} moreTo="/news" items={news} />
-        <Column title="Notes" moreLabel={en ? 'All →' : '전체 보기 →'} moreTo="/notes" items={notes} />
-        <Column title={en ? 'Updated' : '최근 변경'} items={changes} />
+        <Column title={en ? 'Recently updated docs' : '최근 바뀐 문서'} items={changes} />
       </div>
     </section>
   );
