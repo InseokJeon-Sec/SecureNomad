@@ -403,12 +403,29 @@ code {
 }
 
 /* ===== 상단 Patch First 링크 (외부 사이트 — 강조 pill + 외부 화살표 유지) ===== */
-.navbar-patchfirst-link {
-  color: var(--ifm-color-primary);
-  font-weight: 600;
+/* ===== SecureNomad 사이트 전환 (News · Patch First · Wiki 공통, 2026-12) =====
+   세 사이트 모두 오른쪽 위에 같은 순서·같은 모양으로 둔다. 지금 사이트는 채워서 표시. 같은 탭에서 이동. */
+.sn-sites { display: inline-flex; align-items: center; gap: 2px; padding: 3px; border: 1px solid var(--ifm-color-emphasis-300); border-radius: 999px; }
+.sn-sites a { padding: 4px 12px; border-radius: 999px; font-size: 0.875rem; font-weight: 560; line-height: 1.5; color: var(--ifm-color-emphasis-700); white-space: nowrap; text-decoration: none; }
+.sn-sites a:hover { background: var(--ifm-color-emphasis-100); color: var(--ifm-color-emphasis-900); text-decoration: none; }
+.sn-sites a[aria-current],
+.sn-sites a[aria-current]:hover { background: #1c2533; color: #fff; font-weight: 650; }
+[data-theme='dark'] .sn-sites a[aria-current],
+[data-theme='dark'] .sn-sites a[aria-current]:hover { background: #eaeff6; color: #11161f; }
+/* 좁은 화면에서도 메뉴 버튼 안이 아니라 머리글에 그대로 보이게 한다(Patch First와 같게) */
+.navbar-sidebar .sn-sites { display: none; }
+@media (max-width: 996px) {
+  .navbar__items--right > .navbar__item:has(.sn-sites) { display: flex; }
+  .navbar__items--right { gap: 2px; }
 }
-.navbar-patchfirst-link:hover {
-  color: var(--ifm-color-primary-dark);
+@media (max-width: 480px) {
+  .sn-sites a { padding: 3px 7px; font-size: 0.78rem; }
+  .sn-brand { gap: 6px; }
+}
+/* 아주 좁은 화면: 방패만 남기고 사이트 이름은 사이트 전환에서 보여 준다 (세 사이트 공통) */
+.sn-brand__home img { flex: none; }
+@media (max-width: 400px) {
+  .sn-brand__sep, .sn-brand__site { display: none; }
 }
 
 /* ===== 본문 이미지(다이어그램·스크린샷) 프레이밍 =====

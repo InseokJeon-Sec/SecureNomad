@@ -212,9 +212,8 @@ const config = {
           {type: 'docSidebar', sidebarId: 'labSidebar', position: 'left', label: 'Lab'},
           {type: 'docSidebar', sidebarId: 'certsSidebar', position: 'left', label: 'Certs'},
           {type: 'docSidebar', sidebarId: 'topicsSidebar', position: 'left', label: 'Topics'},
-          {href: 'https://patch.securenomad.kr/', label: 'Patch First', position: 'left', target: '_blank', rel: 'noopener noreferrer', className: 'navbar-patchfirst-link'},
           {type: 'localeDropdown', position: 'right'},
-          {href: isKorean ? 'https://securenomad.kr/about' : 'https://securenomad.kr/en/about', target: '_self', label: 'Profile', position: 'right'},
+          {type: 'html', position: 'right', value: '<nav class="sn-sites" aria-label="SecureNomad 사이트"><a href="https://news.securenomad.kr/">News</a><a href="https://patch.securenomad.kr/">Patch First</a><a href="https://wiki.securenomad.kr/" aria-current="page">Wiki</a></nav>'},
         ],
       },
       footer: {
