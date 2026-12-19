@@ -152,26 +152,17 @@ const config = {
   plugins: [
     recentPostsPlugin,
     movedToNewsPlugin,
-    [
-      '@docusaurus/plugin-pwa',
-      {
-        debug: false,
-        offlineModeActivationStrategies: [
-          'appInstalled',
-          'standalone',
-          'queryString',
-        ],
-        pwaHead: [
-          {tagName: 'link', rel: 'icon', href: '/img/logo192.png'},
-          {tagName: 'link', rel: 'manifest', href: '/manifest.json'},
-          {tagName: 'meta', name: 'theme-color', content: '#2f6fb3'},
-          {tagName: 'meta', name: 'apple-mobile-web-app-capable', content: 'yes'},
-          {tagName: 'meta', name: 'apple-mobile-web-app-status-bar-style', content: 'black'},
-          {tagName: 'meta', name: 'apple-mobile-web-app-title', content: 'SN Wiki'},
-          {tagName: 'link', rel: 'apple-touch-icon', href: '/img/app-180.png'},
-        ],
-      },
-    ],
+  ],
+
+  // 홈 화면에 추가할 때의 아이콘과 이름 (News·Patch First와 같은 방식).
+  // 2026-12-19 오프라인 저장(PWA 플러그인)을 뺐다: 홈 화면 앱으로 열면 예전 화면이 남고 상단이 검게 보이던 문제.
+  // 이미 설치된 기기의 옛 서비스 워커는 static/sw.js가 스스로 지우고 새로고침한다.
+  headTags: [
+    {tagName: 'link', attributes: {rel: 'icon', href: '/img/logo192.png'}},
+    {tagName: 'link', attributes: {rel: 'manifest', href: '/manifest.json'}},
+    {tagName: 'meta', attributes: {name: 'theme-color', content: '#ffffff'}},
+    {tagName: 'meta', attributes: {name: 'apple-mobile-web-app-title', content: 'SN Wiki'}},
+    {tagName: 'link', attributes: {rel: 'apple-touch-icon', href: '/img/app-180.png'}},
   ],
 
   themeConfig:
